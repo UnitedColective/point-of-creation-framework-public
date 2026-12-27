@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "point-of-creation-framework"
+version = "2.2.0"
+description = "Point of Creation Framework (PCF): δ = ρ₁(Δ²X) + 2/3 — an exploratory time-series statistic"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "A.M. Sterling", email = "ucroutreach@proton.me"}
+]
+keywords = [
+    "time-series", "autocorrelation", "second-differences",
+    "complexity", "generative-dynamics", "prime-gaps", "HRV"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+dependencies = [
+    "numpy>=1.20.0",
+    "scipy>=1.7.0",
+]
+
+[project.optional-dependencies]
+full = [
+    "pandas>=1.3.0",
+    "matplotlib>=3.4.0",
+    "scikit-learn>=0.24.0",
+    "statsmodels>=0.13.0",
+]
+dev = [
+    "pytest>=6.2.0",
+    "jupyter>=1.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/UnitedColective/point-of-creation-framework-public"
+Repository = "https://github.com/UnitedColective/point-of-creation-framework-public"
+DOI = "https://doi.org/10.5281/zenodo.23441782"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["code*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
