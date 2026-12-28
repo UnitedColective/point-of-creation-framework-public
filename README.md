@@ -37,7 +37,7 @@ See the [archived v2.2.0 paper and deposit](https://doi.org/10.5281/zenodo.23441
 
 ## Reproduction and installation
 
-This is a curated research snapshot, staged for owner review. The original development history remains private. The preprint and its deposited ZIP are available through the version DOI; their byte equivalence with this source snapshot is not established. No raw third-party datasets are included.
+This public snapshot contains the PCF reference implementation, supporting mathematical notes and reproducibility checks. The original development history remains private. The preprint and its deposited ZIP are available through the version DOI; their byte equivalence with this source snapshot is not established. No raw third-party datasets are included.
 
 Python 3.9+ is declared in [pyproject.toml](pyproject.toml). From a separate clean checkout, create an isolated environment and install dependencies before attempting the documented commands:
 
